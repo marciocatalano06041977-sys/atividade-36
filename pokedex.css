@@ -1,0 +1,85 @@
+.pokedex-header {
+  background-color: #dc0a2d;
+  border-bottom: 5px solid #8b0000;
+}
+
+.pokedex-lens {
+  width: 45px;
+  height: 45px;
+  background: radial-gradient(circle at 30% 30%, #6ce5ff, #0077b6);
+  border: 4px solid #ffffff;
+  border-radius: 50%;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.4);
+}
+
+.led {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: 1px solid #333;
+  display: inline-block;
+}
+
+.led-red { background-color: #ff595e; }
+.led-yellow { background-color: #ffca3a; }
+.led-green { background-color: #8ac926; }
+
+.carousel-item img {
+  height: 230px;
+  object-fit: contain;
+  margin: 0 auto;
+}
+
+.gif-preview {
+  height: 85px;
+  width: 85px;
+  object-fit: contain;
+  background: #ffffff;
+  border-radius: 8px;
+  padding: 5px;
+  border: 1px solid #dee2e6;
+}
+
+.evolution-card {
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  width: 130px;
+}
+
+.evolution-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.evolution-card img {
+  height: 85px;
+  object-fit: contain;
+}
+
+.type-badge {
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  letter-spacing: 0.5px;
+  padding: 6px 14px;
+}
+
+.type-fire { background-color: #F08030; color: #fff; }
+.type-water { background-color: #6890F0; color: #fff; }
+.type-grass { background-color: #78C850; color: #fff; }
+.type-electric { background-color: #F8D030; color: #212529; }
+.type-ice { background-color: #98D8D8; color: #212529; }
+.type-fighting { background-color: #C03028; color: #fff; }
+.type-poison { background-color: #A040A0; color: #fff; }
+.type-ground { background-color: #E0C068; color: #212529; }
+.type-flying { background-color: #A890F0; color: #fff; }
+.type-psychic { background-color: #F85888; color: #fff; }
+.type-bug { background-color: #A8B820; color: #fff; }
+.type-rock { background-color: #B8A038; color: #fff; }
+.type-ghost { background-color: #705898; color: #fff; }
+.type-dragon { background-color: #7038F8; color: #fff; }
+.type-dark { background-color: #705848; color: #fff; }
+.type-steel { background-color: #B8B8D0; color: #212529; }
+.type-fairy { background-color: #EE99AC; color: #212529; }
+.type-normal { background-color: #A8A878; color: #fff; }
+
+
